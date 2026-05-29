@@ -80,16 +80,6 @@ services:
       - statics:/mnt/volumes/statics
     restart: unless-stopped
 
-  # Gets and installs letsencrypt certificates
-  letsencrypt:
-    image: geonode/letsencrypt:2.6.0-latest
-    container_name: letsencrypt4${COMPOSE_PROJECT_NAME}
-    env_file:
-      - .env
-    volumes:
-      - nginx-certificates:/geonode-certificates
-    restart: unless-stopped
-
   # Geoserver backend
   geoserver:
     image: geonode/geoserver:2.27.4-latest
