@@ -77,7 +77,7 @@ drf-spectacular==0.27.2
 geonode-dynamic-rest==2.3.0.1
 
 
-geonode-pinax-notifications==6.0.0.3
+geonode-pinax-notifications==6.0.0.4
 
 # GeoNode org maintained apps.
 # django-geonode-mapstore-client==4.0.5
